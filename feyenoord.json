@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-11-28T15:05:32.464Z",
+  "updatedAt": "2026-11-29T15:07:02.613Z",
   "teamId": 675,
   "upcoming": {
-    "utcDate": "2026-11-29T13:30:00Z",
+    "utcDate": "2026-12-05T15:30:00Z",
     "competition": "Eredivisie",
-    "homeTeam": "Feyenoord Rotterdam",
-    "awayTeam": "AFC Ajax",
-    "homeTeamId": 675
+    "homeTeam": "Willem II Tilburg",
+    "awayTeam": "Feyenoord Rotterdam",
+    "homeTeamId": 672
   },
   "lastResult": {
     "utcDate": "2026-11-24T20:00:00Z",
