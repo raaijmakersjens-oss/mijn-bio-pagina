@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T15:07:02.613Z",
+  "updatedAt": "2026-11-30T18:27:02.941Z",
   "teamId": 675,
   "upcoming": {
     "utcDate": "2026-12-05T15:30:00Z",
@@ -9,12 +9,12 @@
     "homeTeamId": 672
   },
   "lastResult": {
-    "utcDate": "2026-11-24T20:00:00Z",
-    "competition": "UEFA Champions League",
+    "utcDate": "2026-11-29T13:30:00Z",
+    "competition": "Eredivisie",
     "homeTeam": "Feyenoord Rotterdam",
-    "awayTeam": "FC Porto",
+    "awayTeam": "AFC Ajax",
     "homeTeamId": 675,
-    "homeScore": 0,
+    "homeScore": 1,
     "awayScore": 1
   }
 }
