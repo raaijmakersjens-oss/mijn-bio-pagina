@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-08T17:42:21.653Z",
+  "updatedAt": "2026-12-09T20:00:05.412Z",
   "teamId": 675,
   "upcoming": {
+    "utcDate": "2026-12-13T13:30:00Z",
+    "competition": "Eredivisie",
+    "homeTeam": "FC Groningen",
+    "awayTeam": "Feyenoord Rotterdam",
+    "homeTeamId": 677
+  },
+  "lastResult": {
     "utcDate": "2026-12-08T17:45:00Z",
     "competition": "UEFA Champions League",
     "homeTeam": "Viking FK",
     "awayTeam": "Feyenoord Rotterdam",
-    "homeTeamId": 5720
-  },
-  "lastResult": {
-    "utcDate": "2026-12-05T15:30:00Z",
-    "competition": "Eredivisie",
-    "homeTeam": "Willem II Tilburg",
-    "awayTeam": "Feyenoord Rotterdam",
-    "homeTeamId": 672,
-    "homeScore": 1,
-    "awayScore": 0
+    "homeTeamId": 5720,
+    "homeScore": 3,
+    "awayScore": 2
   }
 }
