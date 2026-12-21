@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-20T11:40:54.043Z",
+  "updatedAt": "2026-12-21T14:19:55.984Z",
   "teamId": 675,
   "upcoming": {
+    "utcDate": "2027-01-10T13:30:00Z",
+    "competition": "Eredivisie",
+    "homeTeam": "Feyenoord Rotterdam",
+    "awayTeam": "PSV",
+    "homeTeamId": 675
+  },
+  "lastResult": {
     "utcDate": "2026-12-20T13:30:00Z",
     "competition": "Eredivisie",
     "homeTeam": "Feyenoord Rotterdam",
     "awayTeam": "FC Twente '65",
-    "homeTeamId": 675
-  },
-  "lastResult": {
-    "utcDate": "2026-12-13T13:30:00Z",
-    "competition": "Eredivisie",
-    "homeTeam": "FC Groningen",
-    "awayTeam": "Feyenoord Rotterdam",
-    "homeTeamId": 677,
-    "homeScore": 6,
-    "awayScore": 5
+    "homeTeamId": 675,
+    "homeScore": 1,
+    "awayScore": 4
   }
 }
